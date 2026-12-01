@@ -3,8 +3,6 @@
 A [Claude Code](https://claude.com/claude-code) hook that notices when the agent is going in circles and makes it
 **stop and talk** instead of trying yet another variation.
 
-> "The model knows it doesn't know. It just doesn't know yet when to stop." – Kubíček
-
 You can't read an agent's confidence from outside, but you can see what *not stopping* looks like: failed calls in a
 row, or the same file or command touched again and again while things keep failing. When that happens, the hook blocks
 the next step and asks Claude for three lines:

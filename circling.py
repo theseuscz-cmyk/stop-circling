@@ -7,8 +7,6 @@ and repeated work on the same target after failures. When that signature shows u
 asks Claude to write three lines – what it tried, what the signal says, what it doesn't know – and to ask the user
 before trying again.
 
-Inspired by an essay by Kubíček: "The model knows it doesn't know. It just doesn't know yet when to stop."
-
 Events:
   PostToolUse (Bash / PowerShell / Edit / MultiEdit / Write): record the call, judge whether it failed, fire when circling.
   UserPromptSubmit: reset – a new message from the user is a new conversation about the problem.
